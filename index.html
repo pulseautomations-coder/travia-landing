@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Travia — Plataforma operativa para agencias de viajes. Propuestas, itinerarios en vivo y portal del cliente en un solo lugar."
+    />
+    <title>Travia — Plataforma para agencias de viajes</title>
+    <link rel="icon" href="assets/travia-logo.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body
+    data-contact-email="info@pulseautomations.es"
+    data-waitlist-endpoint="api/waitlist.php"
+    data-waitlist-stats-endpoint="api/stats.php"
+    data-waitlist-base-count="9"
+  >
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="#top" class="brand" aria-label="Travia — inicio">
+          <img src="assets/travia-logo.png" alt="" width="40" height="37" class="brand-mark" />
+          <span class="brand-name">Travia</span>
+        </a>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Abrir menú"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="Principal">
+          <a href="#funciones">Funciones</a>
+          <a href="#flujo">Cómo funciona</a>
+          <a href="#portal">Portal del viajero</a>
+          <a href="#planes">Planes</a>
+          <a href="#lista-espera" class="btn btn-primary btn-sm nav-cta">Lista de espera</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-bg" aria-hidden="true">
+          <div class="hero-blob hero-blob-1"></div>
+          <div class="hero-blob hero-blob-2"></div>
+          <div class="hero-grid"></div>
+        </div>
+
+        <div class="container hero-grid-layout">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Para agencias y agentes de viajes</p>
+            <h1>
+              Propuestas, itinerarios y portal del cliente
+              <span class="text-gradient">en un solo lugar</span>
+            </h1>
+            <p class="hero-lead">
+              Travia centraliza la operación diaria de tu agencia: clientes, propuestas comerciales,
+              envíos por correo, itinerarios en vivo y una experiencia moderna para el viajero.
+            </p>
+            <div class="hero-actions">
+              <a href="#lista-espera" class="btn btn-primary">Reservar mi cupo</a>
+              <a href="#flujo" class="btn btn-ghost">Ver cómo funciona</a>
+            </div>
+            <ul class="hero-points">
+              <li class="hero-point-accent">Sin tarjeta de crédito</li>
+              <li>Te avisamos cuando abramos nuevos cupos</li>
+              <li>Prioridad para agencias en la lista</li>
+            </ul>
+          </div>
+
+          <div class="hero-visual reveal" style="--reveal-delay: 120ms">
+            <div class="mockup-card mockup-main">
+              <div class="mockup-topbar">
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="mockup-title">Panel de agencia</span>
+              </div>
+              <div class="mockup-body">
+                <div class="mockup-stat">
+                  <span class="label">Propuestas activas</span>
+                  <strong>12</strong>
+                </div>
+                <div class="mockup-stat">
+                  <span class="label">Itinerarios publicados</span>
+                  <strong>8</strong>
+                </div>
+                <div class="mockup-flow">
+                  <div class="flow-step done">
+                    <span>Cliente</span>
+                  </div>
+                  <div class="flow-arrow" aria-hidden="true">→</div>
+                  <div class="flow-step done">
+                    <span>Propuesta</span>
+                  </div>
+                  <div class="flow-arrow" aria-hidden="true">→</div>
+                  <div class="flow-step active">
+                    <span>Itinerario</span>
+                  </div>
+                </div>
+                <div class="mockup-quote">
+                  <p class="quote-dest">Roma · 7 noches</p>
+                  <p class="quote-meta">Enviada · Pendiente de respuesta</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mockup-card mockup-portal">
+              <p class="portal-label">Portal del viajero</p>
+              <p class="portal-dest">Próximo evento</p>
+              <p class="portal-event">Check-in hotel · 15:00</p>
+              <span class="portal-badge">En vivo</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="audience-strip">
+        <div class="container strip-inner reveal">
+          <p>Más que generar PDFs: un sistema de trabajo para toda la agencia.</p>
+          <div class="strip-tags">
+            <span>Agentes freelance</span>
+            <span>Agencias pequeñas</span>
+            <span>Equipos con varios empleados</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="por-que">
+        <div class="container two-col">
+          <div class="reveal">
+            <p class="eyebrow">El problema</p>
+            <h2>Demasiadas herramientas, poca visibilidad del flujo completo</h2>
+            <p>
+              Hojas de cálculo, correos sueltos, documentos en carpetas y mensajes de WhatsApp con
+              la misma pregunta una y otra vez. La operación se fragmenta y la experiencia del cliente
+              pierde coherencia.
+            </p>
+          </div>
+          <div class="solution-card reveal" style="--reveal-delay: 100ms">
+            <p class="eyebrow eyebrow-light">La solución Travia</p>
+            <h3>Una plataforma operativa de punta a punta</h3>
+            <p>
+              Desde el primer contacto con el cliente hasta el itinerario publicado en vivo. Todo el
+              equipo trabaja en el mismo entorno, con plantillas, seguimiento comercial y una
+              experiencia profesional para el viajero.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-muted" id="funciones">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Funciones</p>
+            <h2>Todo lo que tu agencia necesita para operar con claridad</h2>
+            <p class="section-lead">
+              Módulos pensados para el día a día: menos fricción comercial, más control operativo y
+              mejor percepción ante el cliente.
+            </p>
+          </div>
+
+          <div class="features-grid">
+            <article class="feature-card reveal">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </div>
+              <h3>Clientes centralizados</h3>
+              <p>
+                Cartera comercial unificada con historial de propuestas, respuestas y operaciones
+                vinculadas a cada viajero.
+              </p>
+            </article>
+
+            <article class="feature-card reveal" style="--reveal-delay: 60ms">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                  <path d="M14 2v6h6M16 13H8M16 17H8M10 9H8" />
+                </svg>
+              </div>
+              <h3>Propuestas guiadas</h3>
+              <p>
+                Asistente de 4 pasos con borrador automático, ítems de vuelo, hotel y servicios, y
+                vista previa antes de enviar.
+              </p>
+            </article>
+
+            <article class="feature-card reveal" style="--reveal-delay: 120ms">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+              </div>
+              <h3>Envío y seguimiento</h3>
+              <p>
+                Propuestas por correo con PDF adjunto, respuesta online del cliente y comparativas
+                cuando hay varias alternativas.
+              </p>
+            </article>
+
+            <article class="feature-card reveal" style="--reveal-delay: 180ms">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                </svg>
+              </div>
+              <h3>Plantillas reutilizables</h3>
+              <p>
+                Estandariza rutas frecuentes y paquetes recurrentes sin perder velocidad ni
+                consistencia comercial.
+              </p>
+            </article>
+
+            <article class="feature-card reveal" style="--reveal-delay: 240ms">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                  <rect x="3" y="4" width="18" height="18" rx="2" />
+                  <path d="M16 2v4M8 2v4M3 10h18" />
+                </svg>
+              </div>
+              <h3>Itinerarios operativos</h3>
+              <p>
+                Línea de tiempo con vuelos, hoteles, traslados y actividades. PDF, vista previa y
+                publicación con un clic.
+              </p>
+            </article>
+
+            <article class="feature-card reveal" style="--reveal-delay: 300ms">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                </svg>
+              </div>
+              <h3>Equipo y marca</h3>
+              <p>
+                Roles para administradores y agentes, logo de agencia, configuración regional y
+                operativa adaptada a tu negocio.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="flujo">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Flujo de trabajo</p>
+            <h2>Del primer contacto al viaje en marcha</h2>
+            <p class="section-lead">
+              El momento clave no es solo generar un PDF: es crear el cliente, enviar la propuesta y
+              publicar el itinerario que el viajero consultará en vivo.
+            </p>
+          </div>
+
+          <ol class="workflow">
+            <li class="workflow-step reveal">
+              <span class="step-num">01</span>
+              <div>
+                <h3>Crea o selecciona el cliente</h3>
+                <p>Base comercial centralizada para todo el equipo.</p>
+              </div>
+            </li>
+            <li class="workflow-step reveal" style="--reveal-delay: 80ms">
+              <span class="step-num">02</span>
+              <div>
+                <h3>Prepara la propuesta</h3>
+                <p>Asistente guiado, plantillas y revisión antes de guardar.</p>
+              </div>
+            </li>
+            <li class="workflow-step reveal" style="--reveal-delay: 160ms">
+              <span class="step-num">03</span>
+              <div>
+                <h3>Envía y recibe respuesta</h3>
+                <p>Correo con PDF y seguimiento de aceptación online.</p>
+              </div>
+            </li>
+            <li class="workflow-step reveal" style="--reveal-delay: 240ms">
+              <span class="step-num">04</span>
+              <div>
+                <h3>Construye el itinerario</h3>
+                <p>Eventos, documentos y notas listos para el viajero.</p>
+              </div>
+            </li>
+            <li class="workflow-step reveal" style="--reveal-delay: 320ms">
+              <span class="step-num">05</span>
+              <div>
+                <h3>Publica el portal en vivo</h3>
+                <p>Enlace personalizado con clima, checklist y próximos eventos.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section portal-section" id="portal">
+        <div class="container portal-layout">
+          <div class="portal-copy reveal">
+            <p class="eyebrow eyebrow-light">Portal del viajero</p>
+            <h2>Una experiencia moderna que eleva tu agencia</h2>
+            <p>
+              Cuando publicas el itinerario, el cliente accede a un portal en vivo con su marca, el
+              detalle del viaje, documentos compartidos, teléfonos de emergencia y el próximo evento
+              destacado.
+            </p>
+            <ul class="portal-list">
+              <li>Saludo personalizado y referencia de reserva</li>
+              <li>Línea de tiempo clara del viaje</li>
+              <li>Checklist previo al viaje y calendario</li>
+              <li>Menos consultas repetitivas por WhatsApp</li>
+            </ul>
+          </div>
+
+          <div class="portal-preview reveal" style="--reveal-delay: 120ms" aria-hidden="true">
+            <div class="phone-frame">
+              <div class="phone-screen">
+                <div class="phone-header">
+                  <img src="assets/travia-logo.png" alt="" width="28" height="26" />
+                  <span>Tu agencia de viajes</span>
+                </div>
+                <p class="phone-greeting">Hola, María</p>
+                <p class="phone-trip">Tu viaje a Roma</p>
+                <div class="phone-weather">22°C · Soleado</div>
+                <div class="phone-next">
+                  <span>Próximo</span>
+                  <strong>Traslado al aeropuerto · 08:30</strong>
+                </div>
+                <div class="phone-docs">
+                  <span>e-ticket.pdf</span>
+                  <span>voucher-hotel.pdf</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-muted" id="planes">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Planes</p>
+            <h2>Empieza con demo, evalúa con prueba y escala con tu agencia</h2>
+            <p class="section-lead">
+              Travia se posiciona como plataforma operativa, no como simple generador de documentos.
+              Elige el punto de entrada que mejor encaje con tu equipo.
+            </p>
+          </div>
+
+          <div class="pricing-grid">
+            <article class="plan-card reveal">
+              <p class="plan-name">Demo</p>
+              <p class="plan-price">Gratis</p>
+              <p class="plan-desc">Explora el producto en minutos con datos de ejemplo editables.</p>
+              <ul>
+                <li>Sin tarjeta de crédito</li>
+                <li>Clientes, propuestas e itinerarios de muestra</li>
+                <li>Ideal para conocer el flujo completo</li>
+              </ul>
+              <a href="#lista-espera" class="btn btn-ghost btn-block">Únete a la lista</a>
+            </article>
+
+            <article class="plan-card plan-featured reveal" style="--reveal-delay: 80ms">
+              <span class="plan-badge">Recomendado</span>
+              <p class="plan-name">Starter</p>
+              <p class="plan-price">Para agentes</p>
+              <p class="plan-desc">Operación real para profesionales independientes o equipos pequeños.</p>
+              <ul>
+                <li>Flujo comercial completo</li>
+                <li>Portal del viajero y plantillas</li>
+                <li>Límites mensuales según plan</li>
+              </ul>
+              <a href="#lista-espera" class="btn btn-primary btn-block">Únete a la lista</a>
+            </article>
+
+            <article class="plan-card reveal" style="--reveal-delay: 160ms">
+              <p class="plan-name">Agency / Pro</p>
+              <p class="plan-price">Equipos</p>
+              <p class="plan-desc">Capacidad ampliada, varios agentes y soporte para agencias en crecimiento.</p>
+              <ul>
+                <li>Gestión de equipo e invitaciones</li>
+                <li>Marca y configuración avanzada</li>
+                <li>Onboarding y migración bajo demanda</li>
+              </ul>
+              <a href="#lista-espera" class="btn btn-ghost btn-block">Únete a la lista</a>
+            </article>
+          </div>
+
+          <p class="pricing-note reveal">
+            También disponible periodo de prueba limitado para evaluar con datos reales. Los precios
+            finales y límites se confirman al activar tu espacio de trabajo.
+          </p>
+        </div>
+      </section>
+
+      <section class="section waitlist-section" id="lista-espera">
+        <div class="waitlist-bg" aria-hidden="true">
+          <div class="waitlist-blob waitlist-blob-1"></div>
+          <div class="waitlist-blob waitlist-blob-2"></div>
+          <div class="waitlist-grid"></div>
+        </div>
+
+        <div class="container waitlist-container">
+          <div class="section-head section-head-center reveal">
+            <p class="eyebrow">Acceso anticipado</p>
+            <h2>
+              Únete a la lista de espera
+              <span class="text-gradient">de Travia</span>
+            </h2>
+            <p class="section-lead">
+              Travia se abre de forma gradual. El acceso está limitado a invitación: déjanos tus
+              datos y te avisaremos cuando haya cupo para tu agencia.
+            </p>
+
+            <div class="waitlist-social-proof reveal" style="--reveal-delay: 40ms" id="waitlist-social-proof">
+              <span class="waitlist-social-pulse" aria-hidden="true"></span>
+              <p>
+                Ya hay
+                <strong class="waitlist-count-wrap">
+                  <span id="waitlist-count" data-waitlist-count>9</span>
+                  <span id="waitlist-count-word">agencias</span>
+                </strong>
+                en la lista de espera
+              </p>
+            </div>
+          </div>
+
+          <div class="waitlist-highlights reveal" style="--reveal-delay: 60ms">
+            <article class="waitlist-highlight waitlist-highlight-accent">
+              <span class="waitlist-highlight-icon" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                  <rect x="2" y="5" width="20" height="14" rx="2" />
+                  <path d="M2 10h20" />
+                </svg>
+              </span>
+              <div>
+                <strong>Sin tarjeta de crédito</strong>
+                <p>Regístrate en la lista sin pagar nada</p>
+              </div>
+            </article>
+            <article class="waitlist-highlight">
+              <span class="waitlist-highlight-icon" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </span>
+              <div>
+                <strong>Prioridad real</strong>
+                <p>Las agencias en lista entran primero</p>
+              </div>
+            </article>
+            <article class="waitlist-highlight">
+              <span class="waitlist-highlight-icon" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+              </span>
+              <div>
+                <strong>Te avisamos por correo</strong>
+                <p>Cuando abramos nuevos cupos</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="waitlist-shell reveal" style="--reveal-delay: 120ms">
+            <aside class="waitlist-aside">
+              <span class="waitlist-badge">Cupos limitados</span>
+              <h3>Tu agencia, en la primera ola de acceso</h3>
+              <p class="waitlist-aside-lead">
+                Reserva tu cupo ahora. Cuando ampliemos el acceso, contactaremos primero a las
+                agencias registradas en la lista.
+              </p>
+
+              <ul class="waitlist-benefits">
+                <li class="waitlist-benefit waitlist-benefit-spotlight">
+                  <span class="waitlist-benefit-icon" aria-hidden="true">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M20 6 9 17l-5-5" />
+                    </svg>
+                  </span>
+                  <div>
+                    <strong>
+                      Sin tarjeta de crédito
+                      <span class="waitlist-benefit-tag" id="waitlist-gratis-tag">Gratis</span>
+                    </strong>
+                    <p>Solo necesitas dejarnos tus datos de contacto.</p>
+                  </div>
+                </li>
+                <li class="waitlist-benefit">
+                  <span class="waitlist-benefit-icon" aria-hidden="true">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M20 6 9 17l-5-5" />
+                    </svg>
+                  </span>
+                  <div>
+                    <strong>Onboarding guiado</strong>
+                    <p>Acompañamiento para los primeros equipos.</p>
+                  </div>
+                </li>
+                <li class="waitlist-benefit">
+                  <span class="waitlist-benefit-icon" aria-hidden="true">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M20 6 9 17l-5-5" />
+                    </svg>
+                  </span>
+                  <div>
+                    <strong>Acceso por invitación</strong>
+                    <p>Te escribiremos personalmente cuando haya cupo.</p>
+                  </div>
+                </li>
+              </ul>
+            </aside>
+
+            <div class="waitlist-form-panel">
+              <div class="waitlist-form-header">
+                <p class="waitlist-form-eyebrow">Formulario de registro</p>
+                <h3>Solicita tu cupo</h3>
+                <p>Completa los campos y confirma tu interés en unos segundos.</p>
+              </div>
+
+              <form id="waitlist-form" class="waitlist-form" novalidate>
+                <div class="form-row">
+                  <div class="form-field">
+                    <label for="waitlist-name">Nombre</label>
+                    <input
+                      id="waitlist-name"
+                      name="name"
+                      type="text"
+                      autocomplete="name"
+                      required
+                      maxlength="120"
+                      placeholder="Tu nombre"
+                    />
+                  </div>
+
+                  <div class="form-field">
+                    <label for="waitlist-email">Correo electrónico</label>
+                    <input
+                      id="waitlist-email"
+                      name="email"
+                      type="email"
+                      autocomplete="email"
+                      required
+                      maxlength="160"
+                      placeholder="tu@agencia.com"
+                    />
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-field">
+                    <label for="waitlist-agency">Agencia <span class="label-optional">(opcional)</span></label>
+                    <input
+                      id="waitlist-agency"
+                      name="agency"
+                      type="text"
+                      autocomplete="organization"
+                      maxlength="160"
+                      placeholder="Nombre de tu agencia"
+                    />
+                  </div>
+
+                  <div class="form-field">
+                    <label for="waitlist-team">Tamaño del equipo <span class="label-optional">(opcional)</span></label>
+                    <select id="waitlist-team" name="team_size">
+                      <option value="">Selecciona una opción</option>
+                      <option value="1">Solo yo</option>
+                      <option value="2-5">2–5 personas</option>
+                      <option value="6-15">6–15 personas</option>
+                      <option value="16+">16 o más</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-honeypot" aria-hidden="true">
+                  <label for="waitlist-website">Sitio web</label>
+                  <input id="waitlist-website" name="website" type="text" tabindex="-1" autocomplete="off" />
+                </div>
+
+                <p id="waitlist-error" class="form-message form-message-error" role="alert" hidden></p>
+
+                <p class="form-trust-chip">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  </svg>
+                  Sin tarjeta de crédito · Sin compromiso
+                </p>
+
+                <button type="submit" class="btn btn-primary btn-block btn-lg btn-submit" id="waitlist-submit">
+                  <span>Reservar mi cupo</span>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
+                </button>
+
+                <p class="form-legal">
+                  Al enviar aceptas que te contactemos sobre Travia. No compartimos tus datos con terceros.
+                </p>
+              </form>
+
+              <div id="waitlist-success" class="waitlist-success" hidden>
+                <div class="success-icon" aria-hidden="true">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25">
+                    <path d="M20 6 9 17l-5-5" />
+                  </svg>
+                </div>
+                <h3>¡Estás en la lista!</h3>
+                <p>
+                  Hemos registrado tu solicitud. Te escribiremos a
+                  <strong id="waitlist-success-email"></strong> cuando abramos nuevos cupos.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <img src="assets/travia-logo.png" alt="" width="32" height="30" />
+          <div>
+            <strong>Travia</strong>
+            <p>Plataforma operativa para agencias de viajes</p>
+          </div>
+        </div>
+        <nav class="footer-nav" aria-label="Pie de página">
+          <a href="#funciones">Funciones</a>
+          <a href="#flujo">Flujo</a>
+          <a href="#portal">Portal</a>
+          <a href="#planes">Planes</a>
+          <a href="#lista-espera">Lista de espera</a>
+          <a href="#" id="footer-contact">Contacto</a>
+        </nav>
+        <p class="footer-studio">PulseAutomations Labs</p>
+      </div>
+      <p class="footer-copy container">© <span id="year"></span> Travia. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

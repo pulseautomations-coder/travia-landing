@@ -1,0 +1,15 @@
+.next
+node_modules
+npm-debug.log*
+dist
+out
+
+.env
+.env.local
+.env.*.local
+
+api/config.php
+data/waitlist.json
+data/*.json
+!data/.gitkeep
+!data/.htaccess
